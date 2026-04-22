@@ -1,5 +1,4 @@
  Files:
-
 # Red-Black Tree Dictionary
 
 A C++ implementation of a Dictionary ADT using a red-black tree, supporting efficient insertion, deletion, lookup, and ordered traversal.
@@ -19,10 +18,4 @@ A C++ implementation of a Dictionary ADT using a red-black tree, supporting effi
 
 ## Build
 ```bash
-makeREADME.md A catalog of  files
-Makefile 
-Dictionary.h 
-Dictionary.cpp 
-DictionaryTest.cpp test client of the Dictionary ADT
-Words.cpp a client for this project
-WordFrequency.cpp a client for this project
+make
